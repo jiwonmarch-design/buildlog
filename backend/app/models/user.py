@@ -1,9 +1,13 @@
 from datetime import UTC, datetime
+from typing import TYPE_CHECKING
 
 from sqlalchemy import Boolean, DateTime, ForeignKey, Integer, String
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
+
+if TYPE_CHECKING:
+    from app.models.material import Material
 
 
 def utc_now() -> datetime:
@@ -26,6 +30,10 @@ class User(Base):
     )
 
     sessions: Mapped[list["AuthSession"]] = relationship(
+        back_populates="user",
+        cascade="all, delete-orphan",
+    )
+    materials: Mapped[list["Material"]] = relationship(
         back_populates="user",
         cascade="all, delete-orphan",
     )

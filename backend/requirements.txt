@@ -2,8 +2,13 @@ alembic==1.20.1
 email-validator==2.3.0
 fastapi==0.162.0
 httpx==0.28.1
+imageio-ffmpeg==0.6.0
+openai==3.39.0
+Pillow==13.0.0
 pydantic-settings==2.16.1
+psycopg[binary]==3.2.13
 pwdlib[argon2]==0.3.1
 pytest==9.1.1
+python-multipart==0.0.32
 SQLAlchemy==2.1.6
 uvicorn[standard]==0.54.0

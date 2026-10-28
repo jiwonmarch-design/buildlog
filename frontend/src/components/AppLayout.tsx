@@ -23,6 +23,7 @@ export function AppLayout() {
         <NavLink className="brand" to="/">BuildLog</NavLink>
         <nav aria-label="주요 메뉴">
           <NavLink to="/">내 기록</NavLink>
+          <NavLink to="/materials">학습 자료함</NavLink>
           <NavLink to="/settings">계정 설정</NavLink>
           <button className="button button--quiet" type="button" onClick={handleLogout}>로그아웃</button>
         </nav>
